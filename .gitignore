@@ -1,0 +1,22 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+venv/
+.venv/
+
+# Local secrets
+.env
+.env.*
+
+# Generated runtime artifacts
+lancedb_store/
+app/__pycache__/
+**/__pycache__/
+
+# OS files
+.DS_Store
+Thumbs.db

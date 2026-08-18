@@ -1,0 +1,17 @@
+# LlamaIndex core and specific integrations we need
+llama-index>=0.10.0
+llama-index-vector-stores-lancedb
+llama-index-embeddings-huggingface
+
+# The LanceDB database
+lancedb
+
+# Environment variable management
+python-dotenv
+
+# For future FastAPI web server
+fastapi
+uvicorn
+
+# OpenAI API client
+openai
